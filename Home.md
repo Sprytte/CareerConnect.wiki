@@ -1,1 +1,1 @@
-Welcome to the TicketManager wiki!
+Welcome to the CareerConnect wiki!
